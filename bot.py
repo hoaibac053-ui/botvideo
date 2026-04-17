@@ -11,8 +11,8 @@ from telegram.ext import (
 )
 
 #  CẤU HÌNH 
-TOKEN = "YOUR_BOT_TOKEN"
-CHANNEL_ID = -1001234567890
+TOKEN = "8684445823:AAG71uhFJgs5Uvy9X_RIm2QtL1bVA2Q0vAQ"
+CHANNEL_ID = -1003810367029
 DELAY = 10800  # 3 tiếng
 
 DATA_FILE = "videos.json"
@@ -46,7 +46,8 @@ async def handle_video(update: Update, context: ContextTypes.DEFAULT_TYPE):
             await update.message.reply_text("⚠️ Video đã tồn tại")
 
 def get_caption():
-    return "🔥 Video hot hôm nay\n📺 Xem ngay!"
+    
+    return "HÓT❤️\n\nKênh tin tức\n\nt.me/theanh28_Officialvn"
 
 async def auto_post(context: ContextTypes.DEFAULT_TYPE):
     global data
